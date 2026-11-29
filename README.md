@@ -1,9 +1,7 @@
 - 👋 Hi, I’m @drewflint18
-- 👀 I’m interested in Modeling and Simulation, Computational Mathematics and Statistics, Artificial Intelligence, Human-AI Teaming, and Multidisciplinary Optimization for Aerospace Applications.
-- 🌱 I’m currently studying Aerospace Engineering at the Georgia Institute of Technology in Atlanta, GA. 
-- 💞️ I’m looking to collaborate on projects for Human-In-The-Loop Command and Control
+- 👀 I’m interested in Modeling and Simulation, Computational Mathematics and Statistics, Artificial Intelligence, and Multidisciplinary Optimization for Critical Infrastructure Applications.
+- 🌱 I’m currently studying Computational Science and Engineering at the Georgia Institute of Technology in Atlanta, GA. 
 - 📫 How to reach me: aflint8@gatech.edu
-- 😄 Pronouns: he/him
 
 <!---
 drewflint18/drewflint18 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
